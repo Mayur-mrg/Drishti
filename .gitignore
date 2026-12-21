@@ -1,0 +1,52 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# AI model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Datasets
+datasets/
+dataset/
+**/datasets/
+**/dataset/
+
+# Temporary AI outputs
+runs/
+wandb/
+mlruns/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.bak
