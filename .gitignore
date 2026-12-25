@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 *.pyo
@@ -54,3 +54,6 @@ build/
 # Django local database
 db.sqlite3
 *.sqlite3
+
+# Django media uploads
+/backend/media/
