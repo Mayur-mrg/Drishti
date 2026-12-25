@@ -50,3 +50,7 @@ build/
 # Temporary files
 *.tmp
 *.bak
+
+# Django local database
+db.sqlite3
+*.sqlite3
